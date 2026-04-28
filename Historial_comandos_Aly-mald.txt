@@ -1,0 +1,73 @@
+sudo apt install kitty
+purge kitty
+sudo apt purge kitty
+sudo apt update && sudo apt up date -y
+sudo sed -i 's/noble/jammy/g' /etc/apt/sources.list
+sudo nano /etc/apt/sources.list
+isb_release -a
+lsb_release -a
+sudo apt install -y --allow-downgrades nmap
+nmap --version
+sudo nmap -sn 192.168.1.0/24
+whoami
+sudo su 
+sudo apt update
+sudo apt upgrate
+sudo apt update
+sudo apt remove sky off the children
+sudo apt remove steam
+sudo apt remove sky: children off the ligth
+sudo apt destroy steam
+sudo apt detele steam
+sudo apt delete steam
+sudo apt removee steam
+sudo apt remove steam
+sudo apt autoremove
+sudo apt clean
+ssh-keygen
+cat$HOME/.ssh/*.pub
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+cd repogit
+git clone git@github.com:Aly-mald/Tp_AySO.git
+sudo apt install git
+git clone git@github.com:Aly-mald/Tp_AySO.git
+cd Tp_AySO
+pwd
+cat/etc/os-release
+cat /etc/os-release
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release
+echo "Usuario=$(whoami)">datos_usuarios.txt
+git add
+git add .
+git commit -m"ASS: agregado 1er ejercicio sobre datos_usuarios.txt"
+git confi --global user.email "ale.mald.fran@gmail.com" y git config --glonal user.name "Aly-mald"
+git config --global user.email "ale.mald.fran@gmail.com" y git config --glonal user.name "Aly-mald"
+git push
+grep "model name" /proc/cpuinfo| head -n1>> datos_usuario.txt,
+git add .
+git commit -m "feat: añadiendo informacion de CPU"
+git confi --global user.email "ale.mald.fran@gmail.com" y git config --glonal user.name "Aly-mald"
+git config --global user.email "ale.mald.fran@gmail.com" y git config --glonal user.name "Aly-mald"
+git plush
+git push
+cat <<EOF>> READNAME.md Alumno: <Alejandra Maldonado> Division: <315> Turno: <Noche> EOF
+cat <<EOF>> READNAME.md 
+ Alumno: <Alejandra Maldonado> 
+ Division: <315> 
+ Turno: <Noche> 
+ EOF
+
+>> EOF.
+EOF.
+EOF
+
+git add READNAME.md datos_usuarios.txt.
+git add READNAME.md datos_usuarios.txt
+git commit -m "ADD: Añadiendo Readname y datos de usuario".
+git config --global user.email "ale.mald.fran@gmail.com" y git config --glonal user.name "Aly-mald"
+git push.
+git push
+history -a
