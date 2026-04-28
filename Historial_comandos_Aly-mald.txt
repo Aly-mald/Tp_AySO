@@ -1,29 +1,4 @@
-sudo apt install kitty
-purge kitty
-sudo apt purge kitty
-sudo apt update && sudo apt up date -y
-sudo sed -i 's/noble/jammy/g' /etc/apt/sources.list
-sudo nano /etc/apt/sources.list
-isb_release -a
-lsb_release -a
-sudo apt install -y --allow-downgrades nmap
-nmap --version
-sudo nmap -sn 192.168.1.0/24
-whoami
-sudo su 
-sudo apt update
-sudo apt upgrate
-sudo apt update
-sudo apt remove sky off the children
-sudo apt remove steam
-sudo apt remove sky: children off the ligth
-sudo apt destroy steam
-sudo apt detele steam
-sudo apt delete steam
-sudo apt removee steam
-sudo apt remove steam
-sudo apt autoremove
-sudo apt clean
+
 ssh-keygen
 cat$HOME/.ssh/*.pub
 cat $HOME/.ssh/*.pub
@@ -58,10 +33,6 @@ cat <<EOF>> READNAME.md
  Alumno: <Alejandra Maldonado> 
  Division: <315> 
  Turno: <Noche> 
- EOF
-
->> EOF.
-EOF.
 EOF
 
 git add READNAME.md datos_usuarios.txt.
